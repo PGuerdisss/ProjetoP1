@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/textTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"
+        android:text="Questionário Felicidade"
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <CheckBox
+        android:id="@+id/cbEstudando"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estudando" />
+
+    <CheckBox
+        android:id="@+id/cbTrabalhando"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trabalhando" />
+
+    <CheckBox
+        android:id="@+id/cbFolga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Folga" />
+
+    <TextView
+        android:id="@+id/labelSono"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quantas horas de sono você teve?"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rgHorasSono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rbSono1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 - 3" />
+
+        <RadioButton
+            android:id="@+id/rbSono2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4 - 8" />
+
+        <RadioButton
+            android:id="@+id/rbSono3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8 - 10" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/labelStress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Qual seu nível de Stress?"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rgStress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rbStress1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 - 3" />
+
+        <RadioButton
+            android:id="@+id/rbStress2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4 - 8" />
+
+        <RadioButton
+            android:id="@+id/rbStress3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8 - 10" />
+    </RadioGroup>
+
+
+    <Button
+        android:id="@+id/btnSalvarFelicidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#993399"
+        android:text="Salvar Respostas" />
+
+</LinearLayout>
